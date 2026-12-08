@@ -217,3 +217,27 @@ html:has(dialog[open]) { overflow: hidden; }
 
 
 
+
+@media (max-width: 760px) {
+  .strip-slider {
+    -webkit-appearance: none;
+    appearance: none;
+    box-shadow: none;
+    filter: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .strip-slider::-webkit-slider-runnable-track,
+  .strip-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    box-shadow: none;
+    filter: none;
+  }
+  .strip-slider::-moz-range-track,
+  .strip-slider::-moz-range-progress,
+  .strip-slider::-moz-range-thumb {
+    box-shadow: none;
+    filter: none;
+  }
+  .strip-slider::-moz-range-track,
+  .strip-slider::-moz-range-progress { background: transparent; }
+}
